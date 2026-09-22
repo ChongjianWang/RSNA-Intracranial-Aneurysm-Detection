@@ -9,8 +9,8 @@ Usage inside a Kaggle notebook:
     server = rsna_inference_server.RsnaInferenceServer(predict)
     server.serve()
 
-For local use, see scripts/predict_cli.py (if present) or the predict()
-function directly ¡ª it only requires a pre-loaded MODELS dict.
+For local use, call load_models() once and then use predict_ensemble();
+see the README for a complete example.
 """
 
 import gc
@@ -21,7 +21,7 @@ import polars as pl
 
 from .config import CFG, ID_COL, LABEL_COLS
 from .dicom_preprocessor import process_dicom_series_safe
-from .model import MODELS, TRANSFORM, load_models, predict_ensemble, release_cuda
+from .model import MODELS, load_models, predict_ensemble, release_cuda
 
 
 def _empty_prediction_df(fill_value: float = 0.1) -> pl.DataFrame:
@@ -34,9 +34,7 @@ def _empty_prediction_df(fill_value: float = 0.1) -> pl.DataFrame:
 
 
 def _predict_inner(series_path: str) -> pl.DataFrame:
-    """Core prediction logic ¡ª loads models lazily, processes DICOM, predicts."""
-    global MODELS
-
+    """Core prediction logic: lazily load models, process DICOM, predict."""
     if not MODELS:
         load_models()
 

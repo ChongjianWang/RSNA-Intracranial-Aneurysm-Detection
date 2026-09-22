@@ -98,7 +98,7 @@ class DICOMPreprocessorKaggle:
         """Return (center, width) for CT; (None, None) for MR or unknown."""
         modality = getattr(ds, 'Modality', 'CT')
         if modality == 'CT':
-            # CTA settings ！ kept for reference; see apply_windowing_or_normalize
+            # CTA settings; kept for reference - see apply_windowing_or_normalize
             # for the actual normalization currently used.
             return "CT", "CT"  # sentinel values
         return None, None
@@ -110,7 +110,7 @@ class DICOMPreprocessorKaggle:
         """Statistical normalization: clip to percentiles, rescale to [0, 255] uint8."""
         # CT branch (center/width sentinel) and MR branch both use percentile norm.
         if center is not None and width is not None:
-            # Hard-coded range (0, 500) ！ matches the original CTA preset
+            # Hard-coded range (0, 500) matching the original CTA preset
             p1, p99 = 0, 500
         else:
             p1, p99 = np.percentile(img, [1, 99])
@@ -140,12 +140,12 @@ class DICOMPreprocessorKaggle:
             frame_idx = img.shape[0] // 2
             img = img[frame_idx]
 
-        # Color ★ grayscale
+        # Color -> grayscale
         if img.ndim == 3 and img.shape[-1] == 3:
             img = cv2.cvtColor(img.astype(np.uint8), cv2.COLOR_RGB2GRAY).astype(np.float32)
 
         # RescaleSlope / RescaleIntercept (skipped in this pipeline)
-        # slope, intercept = 1, 0 ！ kept as-is for compatibility
+        # slope, intercept forced to 1, 0 - kept as-is for compatibility
         return img
 
     # ------------------------------------------------------------------
@@ -187,7 +187,7 @@ class DICOMPreprocessorKaggle:
         return self._process_multiple_2d_dicoms(datasets)
 
     # ------------------------------------------------------------------
-    # Internal ！ two flavours
+    # Internal - two flavours
     # ------------------------------------------------------------------
     def _process_single_3d_dicom(self, ds: pydicom.Dataset) -> np.ndarray:
         volume = ds.pixel_array.astype(np.float32)

@@ -2,7 +2,7 @@
 Model loading and ensemble inference for RSNA 2025.
 
 Supports a 5-fold timm EfficientNetV2-S model (32 input channels, 14 outputs).
-Designed for Kaggle Code Competition ¡ª see also src/inference.py for the full
+Designed for Kaggle Code Competition; see also src/inference.py for the full
 predict() entry point that plugs into kaggle_evaluation.
 """
 
@@ -53,12 +53,12 @@ def get_inference_transform(size: int = None) -> A.Compose:
 # ------------------------------------------------------------------
 # Model loading
 # ------------------------------------------------------------------
-def load_model_fold(fold: int, model_dir: str = None) -> nn.Module:
+def load_model_fold(fold: int, model_dir: Optional[str] = None) -> nn.Module:
     """Load a single fold's best checkpoint."""
     model_dir = model_dir or CFG.model_dir
     if not model_dir:
         raise FileNotFoundError(
-            "model_dir is empty ¡ª set CFG.model_dir or env var RSNA_MODEL_DIR"
+            "model_dir is empty - set CFG.model_dir or env var RSNA_MODEL_DIR"
         )
 
     model_path = Path(model_dir) / f'{CFG.model_name}_fold{fold}_best.pth'
@@ -79,11 +79,16 @@ def load_model_fold(fold: int, model_dir: str = None) -> nn.Module:
     return model
 
 
-def load_models(model_dir: str = None) -> None:
-    """Load all fold models into the global MODELS dict and initialise TRANSFORM."""
-    global MODELS, TRANSFORM
+def load_models(model_dir: Optional[str] = None) -> None:
+    """Load all fold models into the global MODELS dict and initialise TRANSFORM.
 
-    MODELS = {}
+    Note: we call MODELS.clear() instead of rebinding MODELS to a new dict so
+    that other modules holding ``from .model import MODELS`` references keep
+    observing the same (now populated) mapping.
+    """
+    global TRANSFORM
+
+    MODELS.clear()
     for fold in CFG.trn_fold:
         try:
             MODELS[fold] = load_model_fold(fold, model_dir)
