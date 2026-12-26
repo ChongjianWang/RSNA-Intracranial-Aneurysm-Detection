@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="206" viewBox="0 0 1040 206" role="img" aria-labelledby="title">
+<title id="title">DICOM series to 32 channels to EfficientNetV2-S to 14 probabilities</title>
+<rect width="1040" height="206" rx="14" fill="#101f32"/>
+<path d="M215 69h88m-8 -8 8 8 -8 8" fill="none" stroke="#6f91a9" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M475 69h88m-8 -8 8 8 -8 8" fill="none" stroke="#6f91a9" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M735 69h88m-8 -8 8 8 -8 8" fill="none" stroke="#6f91a9" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M83 90l47 -20 47 20 -47 20Z" fill="#1c354d" stroke="#62829a" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<path d="M83 81l47 -20 47 20 -47 20Z" fill="#1c354d" stroke="#62829a" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<path d="M83 72l47 -20 47 20 -47 20Z" fill="#1c354d" stroke="#62829a" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<path d="M83 63l47 -20 47 20 -47 20Z" fill="#1c354d" stroke="#62829a" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<path d="M83 54l47 -20 47 20 -47 20Z" fill="#1c354d" stroke="#5cdcd5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<path d="M112 57C101 48 117 40 130 43C144 40 159 48 148 57Q130 64 112 57Z" fill="none" stroke="#baeaea" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="130" cy="55" r="3" fill="#5cdcd5"/>
+<path d="M338 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M343 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M348 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M353 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M358 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M363 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M368 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M373 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M378 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M383 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M388 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M393 44l41 -9v59l-41 9Z" fill="#163449" stroke="#668fa4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M398 44l41 -9v59l-41 9Z" fill="#163449" stroke="#5cdcd5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M406 56l25 -5" fill="none" stroke="#baeaea" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<path d="M406 65l25 -5" fill="none" stroke="#baeaea" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<path d="M406 74l25 -5" fill="none" stroke="#baeaea" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<path d="M406 83l25 -5" fill="none" stroke="#baeaea" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<path d="M592 49L631 35" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 49L631 52" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 49L631 69" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 69L631 52" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 69L631 69" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 69L631 86" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 89L631 69" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 89L631 86" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M592 89L631 103" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 35L670 44" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 52L670 44" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 52L670 69" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 69L670 44" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 69L670 69" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 69L670 94" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 86L670 69" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 86L670 94" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M631 103L670 94" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M670 44L709 57" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M670 69L709 57" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M670 69L709 81" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<path d="M670 94L709 81" fill="none" stroke="#527691" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
+<circle cx="592" cy="49" r="5" fill="#baeaea"/>
+<circle cx="592" cy="69" r="5" fill="#baeaea"/>
+<circle cx="592" cy="89" r="5" fill="#baeaea"/>
+<circle cx="631" cy="35" r="5" fill="#5cdcd5"/>
+<circle cx="631" cy="52" r="5" fill="#5cdcd5"/>
+<circle cx="631" cy="69" r="5" fill="#5cdcd5"/>
+<circle cx="631" cy="86" r="5" fill="#5cdcd5"/>
+<circle cx="631" cy="103" r="5" fill="#5cdcd5"/>
+<circle cx="670" cy="44" r="5" fill="#baeaea"/>
+<circle cx="670" cy="69" r="5" fill="#baeaea"/>
+<circle cx="670" cy="94" r="5" fill="#baeaea"/>
+<circle cx="709" cy="57" r="5" fill="#5cdcd5"/>
+<circle cx="709" cy="81" r="5" fill="#5cdcd5"/>
+<rect x="861" y="36" width="98" height="7" rx="3" fill="#2f4960"/>
+<rect x="861" y="36" width="59" height="7" rx="3" fill="#5cdcd5"/>
+<rect x="861" y="51" width="98" height="7" rx="3" fill="#2f4960"/>
+<rect x="861" y="51" width="32" height="7" rx="3" fill="#baeaea"/>
+<rect x="861" y="66" width="98" height="7" rx="3" fill="#2f4960"/>
+<rect x="861" y="66" width="79" height="7" rx="3" fill="#5cdcd5"/>
+<rect x="861" y="81" width="98" height="7" rx="3" fill="#2f4960"/>
+<rect x="861" y="81" width="45" height="7" rx="3" fill="#baeaea"/>
+<rect x="861" y="96" width="98" height="7" rx="3" fill="#2f4960"/>
+<rect x="861" y="96" width="70" height="7" rx="3" fill="#5cdcd5"/>
+<text x="130" y="144" font-size="23" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#f6fbff">DICOM series</text>
+<text x="130" y="173" font-size="19" font-family="Arial, sans-serif" text-anchor="middle" fill="#b7cfe1">One scan</text>
+<text x="390" y="144" font-size="23" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#f6fbff">32 channels</text>
+<text x="390" y="173" font-size="19" font-family="Arial, sans-serif" text-anchor="middle" fill="#b7cfe1">384 × 384 pixels</text>
+<text x="650" y="144" font-size="23" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#f6fbff">EfficientNetV2-S</text>
+<text x="650" y="173" font-size="19" font-family="Arial, sans-serif" text-anchor="middle" fill="#b7cfe1">Up to five folds</text>
+<text x="910" y="144" font-size="23" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#f6fbff">14 probabilities</text>
+<text x="910" y="173" font-size="19" font-family="Arial, sans-serif" text-anchor="middle" fill="#b7cfe1">Mean across folds</text>
+</svg>
